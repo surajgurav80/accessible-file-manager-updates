@@ -1,0 +1,7 @@
+{
+  "versionCode": 12,
+  "versionName": "1.12",
+  "apkUrl": "https://github.com/surajgurav80/accessible-file-manager-updates/releases/latest/download/AccessibleFileManager.apk",
+  "sha256": "54c17f6b1f74b464bd1af2a32e88c9a07ef2260fe9e319d1d387a29003a085b3",
+  "notes": "Version 1.12: in-app update checking is now set up. Use Check for update in the More options menu to get future versions."
+}
