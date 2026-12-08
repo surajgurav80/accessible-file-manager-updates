@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "1.13",
-  "apkUrl": "https://github.com/surajgurav80/accessible-file-manager-updates/releases/latest/download/AccessibleFileManager.apk",
-  "sha256": "9f05ba9428eeea53aa91daf5c6f75d23a5c1192651dfbf50828fde95aa07de50",
-  "notes": "The app is now called File Flow. Internal storage and SD card now say total and free space when you focus them."
+  "versionCode": 6,
+  "versionName": "6",
+  "apkUrl": "https://github.com/surajgurav80/accessible-file-manager-updates/releases/latest/download/File%20Flow%20V6.apk",
+  "sha256": "4734cc614b58f9b4eca2fd8d8fc7e87b88562f9d0713320fbf7f40027cdd7b35",
+  "notes": "Check for update is back: File Flow can now find new versions itself. The More options menu on the home screen is now Settings, About, Check for update."
 }
