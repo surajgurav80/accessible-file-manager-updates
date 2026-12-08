@@ -1,17 +1,14 @@
 {
   "package": "com.sarsande",
-  "versionCode": 11,
-  "versionName": "11",
-  "apkUrl": "https://github.com/surajgurav80/accessible-file-manager-updates/releases/download/v11/File.Flow.V11.apk",
-  "sha256": "d988002a4f70c12a11437f86b4b3f44b5a170b99b2fe5d85681cde3b3609fd4e",
-  "sizeBytes": 4523743,
-  "notes": "Update checks are easier to repeat, the date and time setting now works everywhere, and downloads show their own progress window.",
+  "versionCode": 12,
+  "versionName": "12",
+  "apkUrl": "https://github.com/surajgurav80/accessible-file-manager-updates/releases/download/v12/File.Flow.V12.apk",
+  "sha256": "f2e82e14862f639fae2063657b30d111df18765c8245f02ee3408bcde3ca4368",
+  "sizeBytes": 4523643,
+  "notes": "Opening internal storage is quieter, rows no longer repeat the file type, and sizes read as MB and GB.",
   "changes": [
-    "After No update available, the More options menu stays open and focus stays on Check for update, so every double tap checks again.",
-    "The Show item date and time setting is now honored for every file and folder.",
-    "The location bar is read only; use Back to go to the parent folder.",
-    "Tapping Internal storage no longer repeats its name.",
-    "While an update downloads, a progress window shows the percent and nothing else is reachable until it finishes.",
-    "New Settings option: Check for automatic update, on by default. Turn it off to update only manually."
+    "Opening Internal storage no longer announces the total, used and free space; the home row already says it.",
+    "Rows no longer announce the file type, such as Audio file or Zip file; the extension says it. Folders still say Folder.",
+    "Sizes now read as letters, for example 4.2 MB instead of 4.2 megabytes."
   ]
 }
