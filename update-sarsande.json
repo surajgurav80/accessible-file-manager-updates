@@ -1,14 +1,13 @@
 {
   "package": "com.sarsande",
-  "versionCode": 12,
-  "versionName": "12",
-  "apkUrl": "https://github.com/surajgurav80/accessible-file-manager-updates/releases/download/v12/File.Flow.V12.apk",
-  "sha256": "f2e82e14862f639fae2063657b30d111df18765c8245f02ee3408bcde3ca4368",
-  "sizeBytes": 4523643,
-  "notes": "Opening internal storage is quieter, rows no longer repeat the file type, and sizes read as MB and GB.",
+  "versionCode": 13,
+  "versionName": "13",
+  "apkUrl": "https://github.com/surajgurav80/accessible-file-manager-updates/releases/download/v13/File.Flow.V13.apk",
+  "sha256": "1822c2eaa5c912fab0e773ffae5a78f82dcdfaa9e912385a7c7929338cd8a8db",
+  "sizeBytes": 4565813,
+  "notes": "Fixes the update failed to install problem: the signature check now works on every Android version.",
   "changes": [
-    "Opening Internal storage no longer announces the total, used and free space; the home row already says it.",
-    "Rows no longer announce the file type, such as Audio file or Zip file; the extension says it. Folders still say Folder.",
-    "Sizes now read as letters, for example 4.2 MB instead of 4.2 megabytes."
+    "Fixed: updating through the app failed with a signature error on some phones. The app is now signed the old way and the new way, so the key check works on every Android version.",
+    "The signature check is also more careful when reading the key, and still rejects any update not signed by the real key."
   ]
 }
