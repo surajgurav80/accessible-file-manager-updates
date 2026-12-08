@@ -1,0 +1,13 @@
+{
+  "package": "com.sarsande",
+  "versionCode": 10,
+  "versionName": "10",
+  "apkUrl": "https://github.com/surajgurav80/accessible-file-manager-updates/releases/download/v10/File.Flow.V10.apk",
+  "sha256": "4c5ad897a7835421d6ab364bab51cc41f264c4b7301e318ee300eab04fde3069",
+  "sizeBytes": 4522391,
+  "notes": "Updates are now verified before installing: File Flow checks that the download is really File Flow, that it is newer, and that it has not been changed. If anything does not match, the update is not installed.",
+  "changes": [
+    "Updates are checked for safety before installing: File Flow confirms the downloaded file is really File Flow, is newer, and has not been changed.",
+    "If an update fails these checks, it is not installed and File Flow tells you."
+  ]
+}
