@@ -1,12 +1,15 @@
 {
-  "versionCode": 8,
-  "versionName": "8",
-  "apkUrl": "https://github.com/surajgurav80/accessible-file-manager-updates/releases/latest/download/File.Flow.V8.apk",
-  "sha256": "42b677a773e7c63023c8ac8283fca27c6851ba4e5404fd95b3e8eb221bae93e9",
-  "sizeBytes": 4520343,
-  "notes": "Going back from a folder now reliably lands the cursor on the folder you opened, and File Flow no longer offers itself in the Open With list.",
+  "versionCode": 9,
+  "versionName": "9",
+  "apkUrl": "https://github.com/surajgurav80/accessible-file-manager-updates/releases/latest/download/File.Flow.V9.apk",
+  "sha256": "5d5c443e33544cfeade88e83ec0f7bd2811ad6e3c608dc1267c82214c3d12ef1",
+  "sizeBytes": 4521263,
+  "notes": "Screen reader polish: storage reads as free of total, every row reads as one box with type and details, a location bar shows where you are, selection announces Selected or Not selected on each row, and the active sort is announced.",
   "changes": [
-    "Going back from a folder or file now reliably lands the cursor on the item you opened.",
-    "File Flow no longer offers itself in the Open With list for files it cannot open."
+    "Storage now says how much is free of the total, like 68 GB free of 128 GB.",
+    "Every folder and file reads as one box: name, type, size or item count, all in one swipe.",
+    "A location bar at the top shows where you are, like Internal storage, Android, data. Double tap it to go back to the parent folder.",
+    "While selecting, every row says Selected or Not selected before its name.",
+    "The active sort is announced, like Sort by Name, Ascending."
   ]
 }
