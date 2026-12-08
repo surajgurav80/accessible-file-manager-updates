@@ -1,7 +1,19 @@
 {
-  "versionCode": 6,
-  "versionName": "6",
-  "apkUrl": "https://github.com/surajgurav80/accessible-file-manager-updates/releases/latest/download/File.Flow.V6.apk",
-  "sha256": "4734cc614b58f9b4eca2fd8d8fc7e87b88562f9d0713320fbf7f40027cdd7b35",
-  "notes": "Check for update is back: File Flow can now find new versions itself. The More options menu on the home screen is now Settings, About, Check for update."
+  "versionCode": 7,
+  "versionName": "7",
+  "apkUrl": "https://github.com/surajgurav80/accessible-file-manager-updates/releases/latest/download/File.Flow.V7.apk",
+  "sha256": "4a339a27ebcb788b227835363c45a1efba4fcf58f9350db7e1f819d88a2487f2",
+  "sizeBytes": 4520279,
+  "notes": "Photos category, Select all and Delete buttons on category lists, What's New and size in update messages, focus returns after Back, Settings in every More options menu, clearer storage announcement, and a fixed order for context menus.",
+  "changes": [
+    "The Category button now sits next to More options at the top of the home screen.",
+    "New Photos category.",
+    "On category file lists, Select all is now a button at the top, with Delete right after it.",
+    "Update messages now show what is new and the download size.",
+    "When you go back from a folder or file, the cursor returns to it.",
+    "Shuffle and repeat now speak once, not twice.",
+    "Settings is now in every More options menu.",
+    "Internal storage now announces total, used and free space.",
+    "Context menus are in a cleaner, fixed order."
+  ]
 }
