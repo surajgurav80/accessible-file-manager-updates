@@ -1,13 +1,15 @@
 {
   "package": "com.sarsande",
-  "versionCode": 13,
-  "versionName": "13",
-  "apkUrl": "https://github.com/surajgurav80/accessible-file-manager-updates/releases/download/v13/File.Flow.V13.apk",
-  "sha256": "1822c2eaa5c912fab0e773ffae5a78f82dcdfaa9e912385a7c7929338cd8a8db",
-  "sizeBytes": 4565813,
-  "notes": "Fixes the update failed to install problem: the signature check now works on every Android version.",
+  "versionCode": 14,
+  "versionName": "14",
+  "apkUrl": "https://github.com/surajgurav80/accessible-file-manager-updates/releases/download/v14/File.Flow.V14.apk",
+  "sha256": "0c8c465066ffd95725660048bcc6fc50e104d8a5fdd0b9fcf345ab9de3160dfb",
+  "sizeBytes": 4567245,
+  "notes": "The most used selection actions are now on a bar at the top: Select all, Share, Copy, Move and Delete, with More options last.",
   "changes": [
-    "Fixed: updating through the app failed with a signature error on some phones. The app is now signed the old way and the new way, so the key check works on every Android version.",
-    "The signature check is also more careful when reading the key, and still rejects any update not signed by the real key."
+    "In selection mode, a new bar at the top holds Select all, Share, Copy, Move and Delete. More options is always the last button.",
+    "While selecting, the title reads the count, for example 2 Selected, and Back reads Cancel selection.",
+    "With one item selected, Rename also shows on the bar. With several, Rename and Details hide.",
+    "More options in selection mode keeps the rarely used actions: Compress to ZIP, Open with, Add to File Flow Home screen, Details and Properties, and Clear selection."
   ]
 }
