@@ -1,7 +1,7 @@
 {
   "versionCode": 6,
   "versionName": "6",
-  "apkUrl": "https://github.com/surajgurav80/accessible-file-manager-updates/releases/latest/download/File%20Flow%20V6.apk",
+  "apkUrl": "https://github.com/surajgurav80/accessible-file-manager-updates/releases/latest/download/File.Flow.V6.apk",
   "sha256": "4734cc614b58f9b4eca2fd8d8fc7e87b88562f9d0713320fbf7f40027cdd7b35",
   "notes": "Check for update is back: File Flow can now find new versions itself. The More options menu on the home screen is now Settings, About, Check for update."
 }
