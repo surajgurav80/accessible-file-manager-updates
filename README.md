@@ -149,7 +149,8 @@ APK is needed.
 - When the file has a `notification` block, the notification is posted once for that `id`, never
   repeated on every start, and only if notifications are allowed. Tapping it opens the app. On
   Android 13 and later the app asks for notification permission once, in words, on a later start
-  after the first one; a refusal is remembered and never asked again.
+  after the first one. The app needs that permission for its playback controls too, so the request is
+  not tied to this file. A refusal is remembered and never asked again.
 - Offline, the cached message is used. On a first run with no cache, there is simply no message.
 
 ### Editing safely
