@@ -1,0 +1,15 @@
+{
+  "id": "announcements-on-2026-12",
+  "title": "Announcements are now on",
+  "message": "This is the first announcement from File Flow. Messages like this one can now reach your phone without a new version of the app.\n\nIf you tap the button below, Telegram opens. If you tap OK, this message closes and will not come back.",
+  "link": {
+    "label": "Go to Telegram",
+    "url": "https://t.me/Latags",
+    "opens": "Telegram"
+  },
+  "show": "once",
+  "notification": {
+    "title": "Announcements are now on",
+    "message": "File Flow can now send you messages like this one."
+  }
+}
