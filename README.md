@@ -90,3 +90,71 @@ previous text until it is fixed.
   ]
 }
 ```
+## `announcements.json`
+
+One short message from the developer, shown inside the app and, when the file asks for it, in the
+notification panel. Edit this file and every phone picks the message up on its next start. No new
+APK is needed.
+
+### Structure
+
+```json
+{
+  "id": "announcements-on-2026-12",
+  "title": "Announcements are now on",
+  "message": "The full message. Line breaks are kept, so a longer message reads in short pieces.",
+  "link": {
+    "label": "Go to Telegram",
+    "url": "https://t.me/Latags",
+    "opens": "Telegram"
+  },
+  "show": "once",
+  "notification": {
+    "title": "Announcements are now on",
+    "message": "File Flow can now send you messages like this one."
+  }
+}
+```
+
+| Field | Required | Meaning |
+| --- | --- | --- |
+| `id` | yes | Stable name for this message, up to 64 characters. It is how the phone remembers that this message was already seen or dismissed, so use a new `id` for a new message and keep the same `id` while only the wording changes |
+| `title` | yes | Dialog title, up to 200 characters. Read by the screen reader as a heading, and the dialog opens with focus on it |
+| `message` | yes | The full message, up to 4000 characters. Line breaks are kept, runs of blank lines are collapsed |
+| `link` | no | One button under the message: `label` (200 characters), `url` (must start with `https://`) and `opens`, the app name the screen reader adds, for example "Telegram" |
+| `show` | no | `once` (the default) shows the message until it is dismissed and never again on that phone. `always` shows it on every app start until the file changes or is removed |
+| `notification` | no | Also post the message in the notification panel: `title` up to 200 characters, `message` up to 500. If either is empty it falls back to the announcement's own title or message |
+
+### Rules the app enforces
+
+- A file with no `id`, `title` or `message` is rejected as a whole, and the phone keeps the last good
+  copy it already has. A `link` without an `https://` url is dropped, the message still shows.
+- `show` only accepts `once` or `always`; anything else is treated as `once`.
+- The whole file may be at most 64 KB.
+- Invalid JSON, a missing file or a network error changes nothing on the phone.
+- No tracking, no analytics: the app only downloads this file.
+
+### How the app uses it
+
+- The app fetches this file quietly in the background at launch, with a 4 second timeout, and caches
+  it on the phone. It never waits for the network and never blocks a screen.
+- The message is shown as a dialog on the home screen only. It is never shown over the player, a
+  folder, the About screen or the settings, and it is held back while audio is playing. In those
+  cases it waits and appears the next time the home screen is shown.
+- The dialog reads the title as a heading, then the message in full, then the link button, which is
+  announced with the app it opens, then an OK button. Focus starts on the title, and closing the
+  dialog puts focus back on the first row of the file list.
+- Dismissing the dialog (OK, the link button, or the Back gesture) records the `id` in the app's own
+  storage on that phone. A `once` message is never shown again after that.
+- When the file has a `notification` block, the notification is posted once for that `id`, never
+  repeated on every start, and only if notifications are allowed. Tapping it opens the app. On
+  Android 13 and later the app asks for notification permission once, in words, on a later start
+  after the first one; a refusal is remembered and never asked again.
+- Offline, the cached message is used. On a first run with no cache, there is simply no message.
+
+### Editing safely
+
+Edit the file on GitHub, keep it valid JSON (double quotes around strings, no trailing commas), keep
+the url on `https://`, then commit to `main`. If something is wrong, phones keep the previous message
+until it is fixed. To stop all announcements, empty the file or delete it; phones then show nothing
+new.
