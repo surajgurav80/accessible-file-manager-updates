@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "sections": [
+    {
+      "heading": "About File Flow",
+      "points": [
+        { "label": "What it is", "text": "a file manager built for blind and low vision users from the ground up." },
+        { "label": "Browse", "text": "move through your storage, open folders, and play audio or video with large controls that announce what is happening." },
+        { "label": "File actions", "text": "select files, then copy, move, rename, delete or share them." },
+        { "label": "TalkBack", "text": "every screen speaks its state, and nothing hides behind a gesture." },
+        { "label": "Sighted users", "text": "with TalkBack off, File Flow switches to a compact layout. If you prefer the large interface, a setting keeps it." }
+      ]
+    },
+    {
+      "heading": "About the developer",
+      "lines": [ "Developer: Lata Sarsande" ],
+      "points": [
+        { "label": "Teaching", "text": "I teach computer skills in a fully accessible way, from the first steps with a screen reader to advanced programming." },
+        { "label": "Microsoft Word", "text": "creating, formatting and editing documents with a screen reader." },
+        { "label": "Microsoft Excel", "text": "working with spreadsheets, entering data and using formulas." },
+        { "label": "Microsoft PowerPoint", "text": "building and presenting slides." },
+        { "label": "Internet navigation", "text": "browsing websites, searching and reading pages." },
+        { "label": "Email handling", "text": "writing, replying and managing email with attachments." },
+        { "label": "Programming", "text": "in the advanced classes I teach C, C++, Python and Java." },
+        { "label": "YouTube", "text": "during the lockdown I published programming tutorials on the Learn Coding with Screen Reader channel. Time did not allow me to continue, but the tutorials are still online for anyone who wants to add to their knowledge." }
+      ]
+    },
+    {
+      "heading": "Suggestions and bugs",
+      "paragraphs": [ "For suggestions or to report a bug, contact on Telegram." ],
+      "buttons": [
+        { "label": "Contact on Telegram", "url": "https://t.me/Latags", "opens": "Telegram" }
+      ]
+    },
+    {
+      "heading": "Updates",
+      "paragraphs": [ "If you want updates for this app and the ones coming next, join the Telegram channel." ],
+      "buttons": [
+        { "label": "Join Telegram Channel", "url": "https://t.me/+bJdmExCx_M8wMTg1", "opens": "Telegram" }
+      ]
+    },
+    {
+      "heading": "Learn more",
+      "paragraphs": [ "Learn Coding with Screen Reader - free tutorials on accessible computing and programming. If you want to build your skills, open the channel and start learning at your own pace." ],
+      "buttons": [
+        { "label": "Learn Coding with Screen Reader", "url": "https://youtube.com/@learncodingwithscreenreade1796", "opens": "YouTube" }
+      ]
+    }
+  ]
+}
