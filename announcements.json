@@ -1,8 +1,0 @@
-{
-  "id": "n1796866608443",
-  "title": "I have successfully updated about page, from which I have",
-  "message": "I have successfully updated about page, from which I have removed Python and Java. Once, close the application completely and open it, then check the about page.",
-  "show": "once",
-  "notification": { "title": "I have successfully updated about page, from which I have", "message": "I have successfully updated about page, from which I have removed Python and Java. Once, close the application completely and open it, then check the about page." },
-  "notificationOnly": true
-}
