@@ -1,15 +1,16 @@
 {
   "package": "com.sarsande",
-  "versionCode": 14,
-  "versionName": "14",
-  "apkUrl": "https://github.com/surajgurav80/accessible-file-manager-updates/releases/download/v14/File.Flow.V14.apk",
-  "sha256": "0c8c465066ffd95725660048bcc6fc50e104d8a5fdd0b9fcf345ab9de3160dfb",
-  "sizeBytes": 4567245,
-  "notes": "The most used selection actions are now on a bar at the top: Select all, Share, Copy, Move and Delete, with More options last.",
+  "versionCode": 15,
+  "versionName": "15",
+  "apkUrl": "https://github.com/surajgurav80/accessible-file-manager-updates/releases/download/v15/File.Flow.V15.apk",
+  "sha256": "eb2609f75b143ff663481480cd5e3d5160164515c36662d2f875c02c830a372b",
+  "sizeBytes": 4705740,
+  "notes": "Settings is redesigned as six clear rows, and the app no longer sends messages or alerts of its own.",
   "changes": [
-    "In selection mode, a new bar at the top holds Select all, Share, Copy, Move and Delete. More options is always the last button.",
-    "While selecting, the title reads the count, for example 2 Selected, and Back reads Cancel selection.",
-    "With one item selected, Rename also shows on the bar. With several, Rename and Details hide.",
-    "More options in selection mode keeps the rarely used actions: Compress to ZIP, Open with, Add to File Flow Home screen, Details and Properties, and Clear selection."
+    "Settings now has six rows: Audio Player, Video Player, Hide file type while renaming, Announce position in list, Show date and time, and Check for updates automatically.",
+    "Every row name is rewritten so it says what the row does.",
+    "The large interface setting is gone. File Flow still switches to the compact layout by itself when TalkBack is off.",
+    "Messages from the developer no longer open inside File Flow, and nothing is fetched in the background.",
+    "The playback controls still appear in the notification panel while audio or video plays."
   ]
 }
