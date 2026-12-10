@@ -1,0 +1,8 @@
+{
+  "id": "n1796896762982",
+  "title": "file flow",
+  "message": "हा एक टेस्टिंग नोटिफिकेशन आहे कृपया याकडे दुर्लक्ष करावे",
+  "show": "once",
+  "notification": { "title": "file flow", "message": "हा एक टेस्टिंग नोटिफिकेशन आहे कृपया याकडे दुर्लक्ष करावे" },
+  "notificationOnly": true
+}
