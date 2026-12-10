@@ -37,6 +37,19 @@ Each section may contain any of these, drawn in this order:
 | `points` | array of `{ "label": "...", "text": "..." }` | A bulleted list, read as "label: text", one focus stop per point, position announced ("list item 3 of 8") |
 | `buttons` | array of `{ "label": "...", "url": "...", "opens": "..." }` | A button that opens the url. `opens` is what the screen reader adds, for example "Telegram" or "YouTube" |
 
+### The three modes
+
+| Mode | In the file | What the phone does |
+| --- | --- | --- |
+| Inside File Flow, once | `show` left out, or `"once"` | Opens as a dialog the first time, then never again on that phone. A `notification` block is posted once as well |
+| Inside File Flow, every start | `"show": "always"` | Opens as a dialog on every app start. A notification is posted only if the file has a `notification` block |
+| Notification only | `"notificationOnly": true` | Posts the message in the notification panel once and never opens a dialog inside File Flow, not even on the first start. Without a `notification` block it uses the announcement's own `title` and `message` for the notification, so the message is never lost |
+
+`notificationOnly` also behaves safely on an older File Flow build that does not know the field: it
+ignores it, and with `show` left out it shows the message as a one-time dialog instead. Leave `show`
+out (or set `"once"`) whenever you use `notificationOnly`, so an older build never repeats it on
+every start.
+
 ### Rules the app enforces
 
 - A `url` must start with `https://`. A button without one is skipped.
@@ -123,6 +136,7 @@ APK is needed.
 | `message` | yes | The full message, up to 4000 characters. Line breaks are kept, runs of blank lines are collapsed |
 | `link` | no | One button under the message: `label` (200 characters), `url` (must start with `https://`) and `opens`, the app name the screen reader adds, for example "Telegram" |
 | `show` | no | `once` (the default) shows the message until it is dismissed and never again on that phone. `always` shows it on every app start until the file changes or is removed |
+| `notificationOnly` | no | `true` makes the message a notification only: it is posted in the notification panel once and never opens as a dialog inside File Flow, not even on the first start. Leave it out for the normal dialog behaviour |
 | `notification` | no | Also post the message in the notification panel: `title` up to 200 characters, `message` up to 500. If either is empty it falls back to the announcement's own title or message |
 
 ### Rules the app enforces
@@ -144,6 +158,8 @@ APK is needed.
 - The dialog reads the title as a heading, then the message in full, then the link button, which is
   announced with the app it opens, then an OK button. Focus starts on the title, and closing the
   dialog puts focus back on the first row of the file list.
+- A message with `"notificationOnly": true` never opens a dialog. The notification is the whole
+  message, and it is recorded as handled once it is posted.
 - Dismissing the dialog (OK, the link button, or the Back gesture) records the `id` in the app's own
   storage on that phone. A `once` message is never shown again after that.
 - When the file has a `notification` block, the notification is posted once for that `id`, never
