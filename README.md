@@ -42,7 +42,7 @@ Each section may contain any of these, drawn in this order:
 | Mode | In the file | What the phone does |
 | --- | --- | --- |
 | Inside File Flow, once | `show` left out, or `"once"` | Opens as a dialog the first time, then never again on that phone. A `notification` block is posted once as well |
-| Inside File Flow, every start | `"show": "always"` | Opens as a dialog on every app start. A notification is posted only if the file has a `notification` block |
+| Inside File Flow, every start | `"show": "always"` | Opens as a dialog on every app start. No notification is posted in this mode |
 | Notification only | `"notificationOnly": true` | Posts the message in the notification panel once and never opens a dialog inside File Flow, not even on the first start. Without a `notification` block it uses the announcement's own `title` and `message` for the notification, so the message is never lost |
 
 `notificationOnly` also behaves safely on an older File Flow build that does not know the field: it
@@ -168,11 +168,29 @@ APK is needed.
   all of them once the notification is expanded; the collapsed row shows the title and the message.
   `link` is a dialog button only, so use `buttons` when the button should also be in the panel.
 - When the file has a `notification` block, the notification is posted once for that `id`, never
-  repeated on every start, and only if notifications are allowed. Tapping it opens the app. On
+  repeated on every start, and only if notifications are allowed. It is posted as soon as the file is
+  seen, either at app start or by the background check below, so it can arrive without the app open. Tapping it opens the app. On
   Android 13 and later the app asks for notification permission once, in words, on a later start
   after the first one. The app needs that permission for its playback controls too, so the request is
   not tied to this file. A refusal is remembered and never asked again.
 - Offline, the cached message is used. On a first run with no cache, there is simply no message.
+
+### Background delivery and the notification
+
+- The app checks this file at start, and also from a background check about every 15 minutes, so a new
+  message reaches the phone without the app being opened. The check needs a network connection and is
+  restored automatically after a phone restart.
+- Android decides exactly when that check runs. It is normally within about 15 minutes of the
+  message being published, but the phone may delay it to save battery, and it can delay it for hours
+  in Doze or deep sleep. On phones with strict battery management (OPPO, vivo, Xiaomi and similar)
+  it can be stopped altogether unless File Flow is allowed to run in the background.
+- Settings has two rows that help: "Notifications" opens the system page where notifications can be
+  allowed or blocked and the sound changed, and "Background delivery" shows whether the app is
+  unrestricted and asks Android for the exemption that keeps the checks running.
+- The notification uses its own channel, "File Flow messages", at high importance, with vibration and
+  a short two note chime that is bundled in the app. If the phone cannot read the bundled chime, the
+  phone's own default notification sound is used instead. The channel can be changed or silenced in
+  Android's notification settings for File Flow.
 
 ### Editing safely
 
