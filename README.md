@@ -135,6 +135,7 @@ APK is needed.
 | `title` | yes | Dialog title, up to 200 characters. Read by the screen reader as a heading, and the dialog opens with focus on it |
 | `message` | yes | The full message, up to 4000 characters. Line breaks are kept, runs of blank lines are collapsed |
 | `link` | no | One button under the message: `label` (200 characters), `url` (must start with `https://`) and `opens`, the app name the screen reader adds, for example "Telegram" |
+| `buttons` | no | Up to three extra buttons, each `{ "label": "...", "url": "https://...", "opens": "..." }` with the same rules as `link`. Drawn in file order after `link`, between the message and OK, and each one also becomes an action button on the notification that opens its own address directly. A fourth item is ignored |
 | `show` | no | `once` (the default) shows the message until it is dismissed and never again on that phone. `always` shows it on every app start until the file changes or is removed |
 | `notificationOnly` | no | `true` makes the message a notification only: it is posted in the notification panel once and never opens as a dialog inside File Flow, not even on the first start. Leave it out for the normal dialog behaviour |
 | `notification` | no | Also post the message in the notification panel: `title` up to 200 characters, `message` up to 500. If either is empty it falls back to the announcement's own title or message |
@@ -155,13 +156,17 @@ APK is needed.
 - The message is shown as a dialog on the home screen only. It is never shown over the player, a
   folder, the About screen or the settings, and it is held back while audio is playing. In those
   cases it waits and appears the next time the home screen is shown.
-- The dialog reads the title as a heading, then the message in full, then the link button, which is
-  announced with the app it opens, then an OK button. Focus starts on the title, and closing the
+- The dialog reads the title as a heading, then the message in full, then one button for `link` and
+  for each `buttons` entry in file order, each announced with the app it opens, then an OK button. Focus starts on the title, and closing the
   dialog puts focus back on the first row of the file list.
 - A message with `"notificationOnly": true` never opens a dialog. The notification is the whole
   message, and it is recorded as handled once it is posted.
 - Dismissing the dialog (OK, the link button, or the Back gesture) records the `id` in the app's own
   storage on that phone. A `once` message is never shown again after that.
+- Every `buttons` entry is also an action on the notification, so tapping "Join" there opens
+  Telegram straight away, without opening File Flow first. Android shows at most three actions, and
+  all of them once the notification is expanded; the collapsed row shows the title and the message.
+  `link` is a dialog button only, so use `buttons` when the button should also be in the panel.
 - When the file has a `notification` block, the notification is posted once for that `id`, never
   repeated on every start, and only if notifications are allowed. Tapping it opens the app. On
   Android 13 and later the app asks for notification permission once, in words, on a later start
