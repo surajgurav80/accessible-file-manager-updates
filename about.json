@@ -8,7 +8,7 @@
         { "label": "Browse", "text": "move through your storage, open folders, and play audio or video with large controls that announce what is happening." },
         { "label": "File actions", "text": "select files, then copy, move, rename, delete or share them." },
         { "label": "TalkBack", "text": "every screen speaks its state, and nothing hides behind a gesture." },
-        { "label": "Sighted users", "text": "with TalkBack off, File Flow switches to a compact layout. If you prefer the large interface, a setting keeps it." }
+        { "label": "Sighted users", "text": "with TalkBack off, File Flow switches to a compact layout by itself." }
       ]
     },
     {
@@ -22,7 +22,8 @@
         { "label": "Internet navigation", "text": "browsing websites, searching and reading pages." },
         { "label": "Email handling", "text": "writing, replying and managing email with attachments." },
         { "label": "Programming", "text": "in the advanced classes I teach C and C++." },
-        { "label": "YouTube", "text": "during the lockdown I published programming tutorials on the Learn Coding with Screen Reader channel. Time did not allow me to continue, but the tutorials are still online for anyone who wants to add to their knowledge." }
+        { "label": "YouTube", "text": "during the lockdown I published programming tutorials on the Learn Coding with Screen Reader channel. Time did not allow me to continue, but the tutorials are still online for anyone who wants to add to their knowledge." },
+        { "label": "Tutorial language", "text": "the tutorials are in Hindi, so you can follow them in the language you use every day." }
       ]
     },
     {
