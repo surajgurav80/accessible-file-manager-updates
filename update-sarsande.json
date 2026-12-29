@@ -1,16 +1,16 @@
 {
  "package": "com.sarsande",
- "versionCode": 25,
- "versionName": "25",
- "apkUrl": "https://github.com/surajgurav80/accessible-file-manager-updates/releases/download/v25/File.Flow.V25.apk",
- "sha256": "e7433ffc32b33d7e44bf8624c2b3ac336ed93a095b99637159a52271e9905d83",
- "sizeBytes": 5003455,
- "notes": "Auto-update is back, Recent is a new category with everything you opened lately in one list in the categories menu, and Continue Playing and Continue Watching pick up where you left off.",
+ "versionCode": 26,
+ "versionName": "26",
+ "apkUrl": "https://github.com/surajgurav80/accessible-file-manager-updates/releases/download/v26/File.Flow.V26.apk",
+ "sha256": "f986a63f5417c6967efa684eb33f2b245bd058e2ff11bd910e8038d5cd249808",
+ "sizeBytes": 5003998,
+ "notes": "Auto-update is back; Continue categories lead and show waiting counts; Recent lists everything opened lately; add categories to File Flow Home; Continue settings are clear.",
  "changes": [
   "Auto-update is back. File Flow checks for a new version itself, and you can also check any time from More options.",
-  "Recent is a new category. Everything you opened lately is now in one list in the categories menu.",
-  "Continue Playing and Continue Watching collect the audio and video you left halfway, and each one tells you how many files are waiting.",
-  "You can put a category on your File Flow home screen now. Long-press the category row and choose Add to File Flow Home screen.",
-  "The two Continue settings are renamed to Continue playing and Continue watching, so it is clear which one is which."
+  "Continue Playing and Continue Watching lead categories, hold half-played audio/video, show waiting counts; hide when empty.",
+  "Recent lists everything opened lately in the categories menu.",
+  "Long-press a category row to add it to the File Flow home screen.",
+  "The Continue settings are now named Continue playing and Continue watching."
  ]
 }
