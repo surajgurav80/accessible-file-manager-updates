@@ -1,0 +1,17 @@
+{
+  "package": "com.sarsande",
+  "versionCode": 24,
+  "versionName": "24",
+  "apkUrl": "https://github.com/surajgurav80/accessible-file-manager-updates/releases/download/v24/File.Flow.V24.apk",
+  "sha256": "6b16225cd01e47fa8da5aeadb5f4f8994315929dec2f2bf5ca35b09a7da3528c",
+  "sizeBytes": 4992302,
+  "notes": "Select all keeps your earlier selection and includes folders, Continue playing and Continue watching remember where you stopped, archives and folders ask before the list, and music and video can be opened in File Flow from other apps.",
+  "changes": [
+    "Select all now adds everything on screen to your selection. Anything you had already selected stays selected, folders are included, and the count it speaks is the real total.",
+    "Continue playing and continue watching. If you stop a file part way, File Flow remembers where, and asks next time whether to carry on. There is a switch for audio and one for video, both on by default, under Settings, Audio Player and Settings, Video Player.",
+    "Opening a zip that has a half-played track asks straight away, before the track list: continue that track from where it stopped, start that track from its beginning, or start from the first track and pick another one.",
+    "A folder that holds a file you stopped part way asks the same question when you open the folder.",
+    "Files you played to the end are never offered again.",
+    "Open With: music and video files can now be opened in File Flow from other apps."
+  ]
+}
