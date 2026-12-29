@@ -1,16 +1,14 @@
 {
  "package": "com.sarsande",
- "versionCode": 26,
- "versionName": "26",
- "apkUrl": "https://github.com/surajgurav80/accessible-file-manager-updates/releases/download/v26/File.Flow.V26.apk",
- "sha256": "f986a63f5417c6967efa684eb33f2b245bd058e2ff11bd910e8038d5cd249808",
- "sizeBytes": 5003998,
- "notes": "Auto-update is back; Continue categories lead and show waiting counts; Recent lists everything opened lately; add categories to File Flow Home; Continue settings are clear.",
+ "versionCode": 27,
+ "versionName": "27",
+ "apkUrl": "https://github.com/surajgurav80/accessible-file-manager-updates/releases/download/v27/File.Flow.V27.apk",
+ "sha256": "c1695c678c68e0c79286d8ea92d0c3bf6ca4ac4fb78c2b8bc62a79682e02abbf",
+ "sizeBytes": 5004977,
+ "notes": "File Flow V27 is out. Fixed: Opening a folder now opens the folder itself, even when a file inside it has a saved playback position. The file remains in the list, and tapping it offers to continue from where you stopped. New: Set ringtone is now Set ringtone and notification tone, featuring three choices: Set ringtone, Set notification tone, and Set alarm tone. This option appears only on audio files. The tone menu automatically announces itself when opened.",
  "changes": [
-  "Auto-update is back. File Flow checks for a new version itself, and you can also check any time from More options.",
-  "Continue Playing and Continue Watching lead categories, hold half-played audio/video, show waiting counts; hide when empty.",
-  "Recent lists everything opened lately in the categories menu.",
-  "Long-press a category row to add it to the File Flow home screen.",
-  "The Continue settings are now named Continue playing and Continue watching."
+  "Fixed: Opening a folder now opens the folder itself, even when a file inside it has a saved playback position. The file remains in the list, and tapping it offers to continue from where you stopped.",
+  "New: Set ringtone is now Set ringtone and notification tone, featuring three choices: Set ringtone, Set notification tone, and Set alarm tone. This option appears only on audio files.",
+  "The tone menu automatically announces itself when opened."
  ]
 }
