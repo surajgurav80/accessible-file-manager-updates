@@ -1,17 +1,16 @@
 {
-  "package": "com.sarsande",
-  "versionCode": 24,
-  "versionName": "24",
-  "apkUrl": "https://github.com/surajgurav80/accessible-file-manager-updates/releases/download/v24/File.Flow.V24.apk",
-  "sha256": "6b16225cd01e47fa8da5aeadb5f4f8994315929dec2f2bf5ca35b09a7da3528c",
-  "sizeBytes": 4992302,
-  "notes": "Select all keeps your earlier selection and includes folders, Continue playing and Continue watching remember where you stopped, archives and folders ask before the list, and music and video can be opened in File Flow from other apps.",
-  "changes": [
-    "Select all now adds everything on screen to your selection. Anything you had already selected stays selected, folders are included, and the count it speaks is the real total.",
-    "Continue playing and continue watching. If you stop a file part way, File Flow remembers where, and asks next time whether to carry on. There is a switch for audio and one for video, both on by default, under Settings, Audio Player and Settings, Video Player.",
-    "Opening a zip that has a half-played track asks straight away, before the track list: continue that track from where it stopped, start that track from its beginning, or start from the first track and pick another one.",
-    "A folder that holds a file you stopped part way asks the same question when you open the folder.",
-    "Files you played to the end are never offered again.",
-    "Open With: music and video files can now be opened in File Flow from other apps."
-  ]
+ "package": "com.sarsande",
+ "versionCode": 25,
+ "versionName": "25",
+ "apkUrl": "https://github.com/surajgurav80/accessible-file-manager-updates/releases/download/v25/File.Flow.V25.apk",
+ "sha256": "e7433ffc32b33d7e44bf8624c2b3ac336ed93a095b99637159a52271e9905d83",
+ "sizeBytes": 5003455,
+ "notes": "Auto-update is back, Recent shows everything you opened lately, and Continue Playing and Continue Watching pick up where you left off.",
+ "changes": [
+  "Auto-update is back. File Flow checks for a new version itself, and you can also check any time from More options.",
+  "Recent shows everything you opened lately, in one place.",
+  "Continue Playing and Continue Watching collect the audio and video you left halfway, and each one tells you how many files are waiting.",
+  "You can put a category on your File Flow home screen now. Long-press the category row and choose Add to File Flow Home screen.",
+  "The two Continue settings are renamed to Continue playing and Continue watching, so it is clear which is which."
+ ]
 }
