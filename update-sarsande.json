@@ -5,12 +5,12 @@
  "apkUrl": "https://github.com/surajgurav80/accessible-file-manager-updates/releases/download/v25/File.Flow.V25.apk",
  "sha256": "e7433ffc32b33d7e44bf8624c2b3ac336ed93a095b99637159a52271e9905d83",
  "sizeBytes": 5003455,
- "notes": "Auto-update is back, Recent shows everything you opened lately, and Continue Playing and Continue Watching pick up where you left off.",
+ "notes": "Auto-update is back, Recent is a new category with everything you opened lately in one list in the categories menu, and Continue Playing and Continue Watching pick up where you left off.",
  "changes": [
   "Auto-update is back. File Flow checks for a new version itself, and you can also check any time from More options.",
-  "Recent shows everything you opened lately, in one place.",
+  "Recent is a new category. Everything you opened lately is now in one list in the categories menu.",
   "Continue Playing and Continue Watching collect the audio and video you left halfway, and each one tells you how many files are waiting.",
   "You can put a category on your File Flow home screen now. Long-press the category row and choose Add to File Flow Home screen.",
-  "The two Continue settings are renamed to Continue playing and Continue watching, so it is clear which is which."
+  "The two Continue settings are renamed to Continue playing and Continue watching, so it is clear which one is which."
  ]
 }
