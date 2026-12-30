@@ -1,14 +1,18 @@
 {
  "package": "com.sarsande",
- "versionCode": 27,
- "versionName": "27",
- "apkUrl": "https://github.com/surajgurav80/accessible-file-manager-updates/releases/download/v27/File.Flow.V27.apk",
- "sha256": "c1695c678c68e0c79286d8ea92d0c3bf6ca4ac4fb78c2b8bc62a79682e02abbf",
- "sizeBytes": 5004977,
- "notes": "File Flow V27 is out. Fixed: Opening a folder now opens the folder itself, even when a file inside it has a saved playback position. The file remains in the list, and tapping it offers to continue from where you stopped. New: Set ringtone is now Set ringtone and notification tone, featuring three choices: Set ringtone, Set notification tone, and Set alarm tone. This option appears only on audio files. The tone menu automatically announces itself when opened.",
+ "versionCode": 28,
+ "versionName": "27.1",
+ "apkUrl": "https://github.com/surajgurav80/accessible-file-manager-updates/releases/download/v27.1/File.Flow.V27.1.apk",
+ "sha256": "1333e927db6e6dc578ecb78baab31b91ba19a5eb20112a89660779fa58abbd85",
+ "sizeBytes": 5007156,
+ "notes": "File Flow V27.1 is out. New: Status is a new category that lists the statuses saved from WhatsApp, with a Show photo status row in Settings for photo statuses. Manage Categories is the first row of the Categories menu, where a category can be unticked to hide it and added back again. Recent now has a Clear Recent button that empties the Recent list only, without deleting any file. Fixed: Pressing Previous or Next in the player changes the track without announcing anything, the Share button reads as Share, and the title says Now playing with the file name only.",
  "changes": [
-  "Fixed: Opening a folder now opens the folder itself, even when a file inside it has a saved playback position. The file remains in the list, and tapping it offers to continue from where you stopped.",
-  "New: Set ringtone is now Set ringtone and notification tone, featuring three choices: Set ringtone, Set notification tone, and Set alarm tone. This option appears only on audio files.",
-  "The tone menu automatically announces itself when opened."
+  "New: Status is a new category. It lists the statuses saved from WhatsApp, and Settings has a Show photo status row that adds photo statuses to the list.",
+  "New: Manage Categories is the first row of the Categories menu. Tick a category to show it, untick it to hide it, and the new count is announced. Add Category puts one back.",
+  "New: Recent has a Clear Recent button. It empties the Recent list only. No files are deleted.",
+  "Fixed: Pressing Previous or Next in the audio or video player changes the track without announcing anything.",
+  "The player's Share button now reads as Share, and the confirmation says Sharing.",
+  "The player's title row reads Now playing followed by the file name, without the track number.",
+  "File Flow is now built for Android 17."
  ]
 }
