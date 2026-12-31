@@ -1,18 +1,16 @@
 {
  "package": "com.sarsande",
- "versionCode": 28,
- "versionName": "27.1",
- "apkUrl": "https://github.com/surajgurav80/accessible-file-manager-updates/releases/download/v27.1/File.Flow.V27.1.apk",
- "sha256": "1333e927db6e6dc578ecb78baab31b91ba19a5eb20112a89660779fa58abbd85",
- "sizeBytes": 5007156,
- "notes": "File Flow V27.1 is out. New: Status is a new category that lists the statuses saved from WhatsApp, with a Show photo status row in Settings for photo statuses. Manage Categories is the first row of the Categories menu, where a category can be unticked to hide it and added back again. Recent now has a Clear Recent button that empties the Recent list only, without deleting any file. Fixed: Pressing Previous or Next in the player changes the track without announcing anything, the Share button reads as Share, and the title says Now playing with the file name only.",
+ "versionCode": 29,
+ "versionName": "27.2",
+ "apkUrl": "https://github.com/surajgurav80/accessible-file-manager-updates/releases/download/v27.2/File.Flow.V27.2.apk",
+ "sha256": "e291c07a943458cc66c22a8b4af84f785782f1b2da480aedc152364324efca0a",
+ "sizeBytes": 5008943,
+ "notes": "What’s new in File Flow 27.2. Colours in dark mode: File Flow now keeps its own colours even when your phone is in dark mode, so the icons and the text inside dialogs no longer turn almost invisible. Playback position: the player’s seek bar now has a name, Playback position, and it still tells you the percentage as you move it. Typing is read back: in the search box and in the rename box, what you type is now read to you as you type it, and both boxes are a little taller. Status clips stay out of Continue: a video you play from the Status category no longer appears in Continue Watching or Continue Playing. Recent only when it has something: the Recent category now appears only when there is something in it, the same way Continue Playing and Continue Watching behave.",
  "changes": [
-  "New: Status is a new category. It lists the statuses saved from WhatsApp, and Settings has a Show photo status row that adds photo statuses to the list.",
-  "New: Manage Categories is the first row of the Categories menu. Tick a category to show it, untick it to hide it, and the new count is announced. Add Category puts one back.",
-  "New: Recent has a Clear Recent button. It empties the Recent list only. No files are deleted.",
-  "Fixed: Pressing Previous or Next in the audio or video player changes the track without announcing anything.",
-  "The player's Share button now reads as Share, and the confirmation says Sharing.",
-  "The player's title row reads Now playing followed by the file name, without the track number.",
-  "File Flow is now built for Android 17."
+  "Colours in dark mode: File Flow now keeps its own colours even when your phone is in dark mode. Before this, the icons and the text inside dialogs could turn almost invisible. The app stays light in dark mode now.",
+  "Playback position: the player’s seek bar now has a name. It says \"Playback position\", and it still tells you the percentage as you move it.",
+  "Typing is read back: in the search box and in the rename box, what you type is now read to you as you type it. Before, the box kept repeating its own description instead. Both boxes are also a little taller.",
+  "Status clips stay out of Continue: a video you play from the Status category no longer appears in Continue Watching or Continue Playing. A status is only a few seconds long, so it never belonged there.",
+  "Recent only when it has something: the Recent category now appears only when there is something in it, the same way Continue Playing and Continue Watching behave. After you clear it, it disappears until you open a file again."
  ]
 }
