@@ -1,15 +1,13 @@
 {
  "package": "com.sarsande",
- "versionCode": 46,
- "versionName": "27.4",
- "apkUrl": "https://github.com/surajgurav80/accessible-file-manager-updates/releases/download/v27.4/File.Flow.V27.4.apk",
- "sha256": "de82da52bd316c765051ebd7313e3e772c8dc4b3e3d431981a852d147428d240",
- "sizeBytes": 5019798,
- "notes": "What's new\n\nCleaner file names: Long numeric file names and extra symbols like underscores are no longer spoken awkwardly inside the file manager.\n\nSmart media labels in folders: Inside their respective folders, status files, screenshots, WhatsApp audio, and Telegram voice notes now clearly announce dates, times, and durations.\n\nBetter WhatsApp folder info: WhatsApp weekly folders in the file manager now show date ranges and accurate voice note counts instead of zero.\n\nImproved sorting: The app resets to A to Z every time you open it, while WhatsApp and Telegram folders always list the newest files first.",
+ "versionCode": 49,
+ "versionName": "27.5",
+ "apkUrl": "https://github.com/surajgurav80/accessible-file-manager-updates/releases/download/v27.5/File.Flow.V27.5.apk",
+ "sha256": "b2cf394e9736bf9e1f15ff44fdaadc9b3de83c5fbef75cea6be4982f8de9632f",
+ "sizeBytes": 5019793,
+ "notes": "What's new\n\n1. Folders no longer read \"File, 0 bytes\". They say Folder and how many items are inside.\n\n2. WhatsApp week folders say the month at both ends, and the year once.",
  "changes": [
-  "Cleaner file names: Long numeric file names and extra symbols like underscores are no longer spoken awkwardly inside the file manager.",
-  "Smart media labels in folders: Inside their respective folders, status files, screenshots, WhatsApp audio, and Telegram voice notes now clearly announce dates, times, and durations.",
-  "Better WhatsApp folder info: WhatsApp weekly folders in the file manager now show date ranges and accurate voice note counts instead of zero.",
-  "Improved sorting: The app resets to A to Z every time you open it, while WhatsApp and Telegram folders always list the newest files first."
+  "Folders no longer read \"File, 0 bytes\". They say Folder and how many items are inside.",
+  "WhatsApp week folders say the month at both ends, and the year once."
  ]
 }
