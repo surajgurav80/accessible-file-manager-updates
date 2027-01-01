@@ -1,16 +1,14 @@
 {
  "package": "com.sarsande",
- "versionCode": 29,
- "versionName": "27.2",
- "apkUrl": "https://github.com/surajgurav80/accessible-file-manager-updates/releases/download/v27.2/File.Flow.V27.2.apk",
- "sha256": "e291c07a943458cc66c22a8b4af84f785782f1b2da480aedc152364324efca0a",
- "sizeBytes": 5008943,
- "notes": "What’s new in File Flow 27.2. Colours in dark mode: File Flow now keeps its own colours even when your phone is in dark mode, so the icons and the text inside dialogs no longer turn almost invisible. Playback position: the player’s seek bar now has a name, Playback position, and it still tells you the percentage as you move it. Typing is read back: in the search box and in the rename box, what you type is now read to you as you type it, and both boxes are a little taller. Status clips stay out of Continue: a video you play from the Status category no longer appears in Continue Watching or Continue Playing. Recent only when it has something: the Recent category now appears only when there is something in it, the same way Continue Playing and Continue Watching behave.",
+ "versionCode": 37,
+ "versionName": "27.3",
+ "apkUrl": "https://github.com/surajgurav80/accessible-file-manager-updates/releases/download/v27.3/File.Flow.V27.3.apk",
+ "sha256": "01fd92e348c2d5b9f64fe16af1f09669db0c07a339b87b34dba9745b2393ef65",
+ "sizeBytes": 5011212,
+ "notes": "Next from Continue: when you start a file from Continue Playing or Continue Watching, Next now plays the next file from the same folder, so a book carries on with the next chapter. Files inside archives: a Continue row for a file that was opened from inside a ZIP now works, and Next plays the next file from that same archive. Cleaner Continue list: temporary copies of files opened from other apps are no longer saved in Continue.",
  "changes": [
-  "Colours in dark mode: File Flow now keeps its own colours even when your phone is in dark mode. Before this, the icons and the text inside dialogs could turn almost invisible. The app stays light in dark mode now.",
-  "Playback position: the player’s seek bar now has a name. It says \"Playback position\", and it still tells you the percentage as you move it.",
-  "Typing is read back: in the search box and in the rename box, what you type is now read to you as you type it. Before, the box kept repeating its own description instead. Both boxes are also a little taller.",
-  "Status clips stay out of Continue: a video you play from the Status category no longer appears in Continue Watching or Continue Playing. A status is only a few seconds long, so it never belonged there.",
-  "Recent only when it has something: the Recent category now appears only when there is something in it, the same way Continue Playing and Continue Watching behave. After you clear it, it disappears until you open a file again."
+  "Next from Continue: when you start a file from Continue Playing or Continue Watching, Next now plays the next file from the same folder. A book carries on with the next chapter, not with the next item in the Continue list.",
+  "Files inside archives: a Continue row for a file that was opened from inside a ZIP now works. Next plays the next file from that same archive.",
+  "Cleaner Continue list: temporary copies of files opened from other apps are no longer saved in Continue."
  ]
 }
