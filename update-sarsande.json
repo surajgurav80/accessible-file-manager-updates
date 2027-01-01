@@ -5,15 +5,7 @@
  "apkUrl": "https://github.com/surajgurav80/accessible-file-manager-updates/releases/download/v27.4/File.Flow.V27.4.apk",
  "sha256": "de82da52bd316c765051ebd7313e3e772c8dc4b3e3d431981a852d147428d240",
  "sizeBytes": 5019798,
- "notes": "What's new
-
-Cleaner file names: Long numeric file names and extra symbols like underscores are no longer spoken awkwardly inside the file manager.
-
-Smart media labels in folders: Inside their respective folders, status files, screenshots, WhatsApp audio, and Telegram voice notes now clearly announce dates, times, and durations.
-
-Better WhatsApp folder info: WhatsApp weekly folders in the file manager now show date ranges and accurate voice note counts instead of zero.
-
-Improved sorting: The app resets to A to Z every time you open it, while WhatsApp and Telegram folders always list the newest files first.",
+ "notes": "What's new\n\nCleaner file names: Long numeric file names and extra symbols like underscores are no longer spoken awkwardly inside the file manager.\n\nSmart media labels in folders: Inside their respective folders, status files, screenshots, WhatsApp audio, and Telegram voice notes now clearly announce dates, times, and durations.\n\nBetter WhatsApp folder info: WhatsApp weekly folders in the file manager now show date ranges and accurate voice note counts instead of zero.\n\nImproved sorting: The app resets to A to Z every time you open it, while WhatsApp and Telegram folders always list the newest files first.",
  "changes": [
   "Cleaner file names: Long numeric file names and extra symbols like underscores are no longer spoken awkwardly inside the file manager.",
   "Smart media labels in folders: Inside their respective folders, status files, screenshots, WhatsApp audio, and Telegram voice notes now clearly announce dates, times, and durations.",
