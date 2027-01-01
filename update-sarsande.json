@@ -1,14 +1,21 @@
 {
  "package": "com.sarsande",
- "versionCode": 37,
- "versionName": "27.3",
- "apkUrl": "https://github.com/surajgurav80/accessible-file-manager-updates/releases/download/v27.3/File.Flow.V27.3.apk",
- "sha256": "01fd92e348c2d5b9f64fe16af1f09669db0c07a339b87b34dba9745b2393ef65",
- "sizeBytes": 5011212,
- "notes": "Next from Continue: when you start a file from Continue Playing or Continue Watching, Next now plays the next file from the same folder, so a book carries on with the next chapter. Files inside archives: a Continue row for a file that was opened from inside a ZIP now works, and Next plays the next file from that same archive. Cleaner Continue list: temporary copies of files opened from other apps are no longer saved in Continue.",
+ "versionCode": 46,
+ "versionName": "27.4",
+ "apkUrl": "https://github.com/surajgurav80/accessible-file-manager-updates/releases/download/v27.4/File.Flow.V27.4.apk",
+ "sha256": "de82da52bd316c765051ebd7313e3e772c8dc4b3e3d431981a852d147428d240",
+ "sizeBytes": 5019798,
+ "notes": "Machine-made names now read as words: a file named as a long number or code says what it is, with its date, size and position. Symbols in a name are never spoken, so underscores, hyphens and dots are heard as spaces. WhatsApp voice note folders read as a date range with the number of voice notes. WhatsApp Audio, Voice Note, Image and Video files read as what they are. Telegram voice notes say how long they run. Status files read as Status 1.mp4, then how long, the size and the position. Durations are read in the background, so scrolling never waits. The count on a folder row in a category is right again. Sorting defaults to name, A to Z, and a change lasts only until the app is closed. Newest first inside WhatsApp week folders, WhatsApp media and Telegram voice notes.",
  "changes": [
-  "Next from Continue: when you start a file from Continue Playing or Continue Watching, Next now plays the next file from the same folder. A book carries on with the next chapter, not with the next item in the Continue list.",
-  "Files inside archives: a Continue row for a file that was opened from inside a ZIP now works. Next plays the next file from that same archive.",
-  "Cleaner Continue list: temporary copies of files opened from other apps are no longer saved in Continue."
+  "Machine-made names now read as words. A file named as a long number or code says what it is, with its date, size and position, instead of reading out the number.",
+  "Symbols in a name are never spoken. Underscores, hyphens and dots inside a file name are heard as spaces.",
+  "WhatsApp voice note folders, named by week, read as a date range with the number of voice notes.",
+  "WhatsApp Audio, Voice Note, Image and Video files read as what they are, with the date from the name.",
+  "Telegram voice notes read as Voice note, with the date and time, how long they run, and their size.",
+  "Status files read as Status 1.mp4, then how long, the size, and the position.",
+  "Durations are read in the background, so scrolling never waits.",
+  "The count on a folder row in a category is right again.",
+  "Sorting: the default is name, A to Z, for folders and files, and a sort you pick lasts only until the app is closed.",
+  "Newest first inside WhatsApp week folders, WhatsApp media and Telegram voice notes."
  ]
 }
